@@ -1,0 +1,8 @@
+# Python 3.10 was used for the original experiments.
+numpy
+pandas
+scikit-learn
+tensorflow        # from-scratch residual-gated Transformer-BiLSTM (Keras)
+torch             # RoBERTa heads
+transformers      # RoBERTa encoder and tokenizer (roberta-base, loaded from a local copy)
+matplotlib        # figures/redraw_figures_1_3_6.py
